@@ -94,3 +94,22 @@ CarSchema.methods.honk = function honk() {
 const theMustang = await Car.findOne({ model: "Mustang" });
 theMustang.honl(); // Ford honkls
 ```
+
+# Run the Files
+
+1 -Set up environment:
+
+- Add the files from Node Templat and run npm install
+  2- Install dependencies
+- Install MongoDb.
+
+```js
+
+npm install mongoose
+
+```
+
+## To have in main.
+
+Mongoose offer a global connection.
+If we require a model, it will use the database main connection setup in your server or index file.
